@@ -1,0 +1,43 @@
+# Environment configuration
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PHP
+*.log
+vendor/
+composer.lock
+.phpunit.result.cache
+
+# Database
+*.sql
+database.sql
+backup_*.sql
+
+# Uploads (keep directory but ignore files)
+uploads/products/*
+uploads/users/*
+!uploads/products/.gitkeep
+!uploads/users/.gitkeep
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Node modules (if using any Node tools)
+node_modules/
+package-lock.json

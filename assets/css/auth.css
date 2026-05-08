@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --auth-brand: #0b6fb8;
+    --auth-brand-deep: #084f85;
+    --auth-bg: #f2f7fc;
+    --auth-text: #10243d;
+    --auth-muted: #61758f;
+    --auth-border: #d9e7f3;
+    --auth-danger: #d6454b;
+    --auth-success: #1d9c6f;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, sans-serif;
+    background:
+        radial-gradient(circle at 10% 5%, #e1f0ff 0%, transparent 38%),
+        radial-gradient(circle at 95% 0%, #ffeccf 0%, transparent 32%),
+        var(--auth-bg);
+    color: var(--auth-text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.card {
+    width: 100%;
+    max-width: 430px;
+    border-radius: 16px;
+    border: 1px solid var(--auth-border);
+    background: #fff;
+    box-shadow: 0 22px 44px rgba(16, 36, 61, 0.15);
+    overflow: hidden;
+}
+
+.card-header {
+    background: linear-gradient(135deg, var(--auth-brand) 0%, #1f91dd 100%);
+    color: #fff;
+    text-align: center;
+    padding: 30px 24px 22px;
+}
+
+.card-header h4 {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+    margin-bottom: 4px;
+    font-size: 1.5rem;
+}
+
+.card-header p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 0.95rem;
+}
+
+.card-header.light-header {
+    background: #fff;
+    color: var(--auth-text);
+    border-bottom: 1px solid var(--auth-border);
+}
+
+.card-header.light-header p {
+    color: var(--auth-muted);
+}
+
+.card-body {
+    padding: 28px 26px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--auth-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.form-control {
+    width: 100%;
+    border: 1px solid var(--auth-border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 0.95rem;
+    color: var(--auth-text);
+    background: #fbfdff;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #7db9e4;
+    box-shadow: 0 0 0 4px rgba(11, 111, 184, 0.15);
+    background: #fff;
+}
+
+.btn {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, var(--auth-brand) 0%, #1485d2 100%);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 20px rgba(11, 111, 184, 0.28);
+    background: linear-gradient(135deg, var(--auth-brand-deep) 0%, var(--auth-brand) 100%);
+}
+
+.alert {
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+    text-align: center;
+}
+
+.alert-danger {
+    background: #fdeeee;
+    border-color: #f3c4c7;
+    color: #8f2a31;
+}
+
+.alert-success {
+    background: #e8f8f1;
+    border-color: #bee7d4;
+    color: #166e4f;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-muted {
+    color: var(--auth-muted);
+    font-size: 0.88rem;
+}
+
+.border-top {
+    border-top: 1px solid var(--auth-border);
+    margin-top: 18px;
+    padding-top: 16px;
+}
+
+a {
+    color: var(--auth-brand);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--auth-brand-deep);
+}
+
+.icon-lock,
+.icon-shield,
+.icon-key {
+    font-size: 2.6rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.otp-group {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.otp-input {
+    width: 44px;
+    height: 56px;
+    border: 1px solid var(--auth-border);
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--auth-text);
+    background: #fbfdff;
+}
+
+.otp-input:focus {
+    outline: none;
+    border-color: #7db9e4;
+    box-shadow: 0 0 0 4px rgba(11, 111, 184, 0.15);
+    background: #fff;
+}
+
+.reset-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.reset-header h4 {
+    font-family: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.42rem;
+    margin-bottom: 4px;
+}
+
+.reset-header p {
+    color: var(--auth-muted);
+    font-size: 0.92rem;
+}

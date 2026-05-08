@@ -1,0 +1,171 @@
+/* ===================================
+   MODERNIZED BIDDING SYSTEM - DARK & SKY BLUE
+   Bootstrap 5 Compatible - 2026 Edition
+   =================================== */
+
+/* Root Variables */
+:root {
+    --primary-color: #0ea5e9;       /* Vibrant Sky Blue */
+    --primary-hover: #38bdf8;
+    --secondary-color: #64748b;
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    --info-color: #06b6d4;
+    --dark-bg: #0f172a;             /* Deep Midnight Navy */
+    --card-bg: #1e293b;             /* Surface Blue */
+    --text-main: #f8fafc !important; /* Force Bright White-Blue */
+    --text-muted: #cbd5e1 !important; /* Lighter Grey for visibility */
+    --border-color: #334155;
+    --transition-speed: 0.3s;
+    --box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    --box-shadow-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.4);
+    --sky-gradient: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-main);
+    background-color: var(--dark-bg);
+    line-height: 1.6;
+}
+
+/* Fix for all standard text elements */
+p, span, label, td, th, li {
+    color: var(--text-main);
+}
+
+/* Navigation Visibility */
+.navbar {
+    background-color: rgba(15, 23, 42, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand {
+    font-size: 1.75rem !important;
+    font-weight: 700;
+    color: var(--primary-color) !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--text-main) !important;
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Hero Section Visibility */
+.hero-section {
+    background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), 
+                url('../images/banner.jpg') center/cover !important;
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-section h1 {
+    color: var(--primary-color);
+    text-shadow: 0 0 15px rgba(14, 165, 233, 0.4);
+}
+
+.hero-section .lead {
+    color: var(--text-muted);
+}
+
+/* Product & Category Cards */
+.card, .product-card, .category-card {
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-main) !important;
+}
+
+.product-card .card-title {
+    color: var(--primary-color) !important;
+}
+
+.product-card .card-text {
+    color: var(--text-muted) !important;
+}
+
+.category-card i {
+    color: var(--primary-color);
+}
+
+/* Forms Visibility */
+.form-label {
+    color: var(--text-main) !important;
+    font-weight: 600;
+}
+
+.form-control, .form-select {
+    background-color: var(--dark-bg) !important;
+    border: 1px solid var(--border-color) !important;
+    color: white !important;
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+/* Table Visibility */
+.table {
+    color: var(--text-main) !important;
+}
+
+.table thead th {
+    color: white !important;
+    background: var(--sky-gradient);
+}
+
+/* Footer Visibility (The Main Problem Area) */
+footer {
+    background-color: #070a13 !important; /* Extra dark to contrast with text */
+    border-top: 1px solid var(--border-color);
+    color: var(--text-main) !important;
+    padding: 4rem 0;
+}
+
+footer h1, footer h2, footer h3, footer h4, footer h5, footer h6 {
+    color: var(--primary-color) !important;
+    margin-bottom: 1.5rem;
+}
+
+footer p, footer span, footer div {
+    color: var(--text-main) !important;
+}
+
+footer a {
+    color: var(--text-muted) !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--primary-color) !important;
+    padding-left: 5px;
+}
+
+/* Alert Visibility */
+.alert {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+}
